@@ -1,0 +1,38 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+
+<div>
+    @if (!String.IsNullOrEmpty(ViewBag.Message))
+            {
+                <strong>@ViewBag.Message</strong>
+            }
+else
+            {
+                <h4>Social Club Membership Campaign!!</h4>
+                <p>This website interface allows a prospective member to join a social club, switch club membership, and change memmbership status as desired. All changes are stored in a database.</p>
+            }
+</div>
+<div class="row">
+    <div class="col-md-4">
+        <h2>Register</h2>
+        <p>
+            When you click on this button you can add a new member's information into the database. 
+        </p>
+        <p>@Html.ActionLink("New Membership", "Insert", "Home", new { area = "" }, new { @class = "btn btn-primary" })</p>
+    </div>
+    <div class="col-md-4">
+        <h2>Update</h2>
+        <p>
+            When you click on this button you can update a member's old information and replace it with new information.
+        </p>
+        <p>@Html.ActionLink("Update Membership", "Update", "Home", new { area = "" }, new { @class = "btn btn-warning" })</p>
+    </div>
+    <div class="col-md-4">
+        <h2>Delete</h2>
+        <p>
+            When you click on this button you can delete a member's information from the database. 
+        </p>
+        <p>@Html.ActionLink("Terminate Membership", "Delete", "Home", new { area = "" }, new { @class = "btn btn-danger" })</p>
+    </div>
+</div>
